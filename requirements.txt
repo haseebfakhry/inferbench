@@ -1,0 +1,19 @@
+# Core
+torch>=2.6
+transformers>=4.45
+onnx>=1.16
+onnxscript>=0.1
+onnxruntime>=1.20
+numpy
+psutil
+# Evaluation and analysis
+datasets
+scikit-learn
+pandas
+matplotlib
+# Serving and load testing (parts 4-5)
+fastapi
+uvicorn
+httpx
+# Tests
+pytest

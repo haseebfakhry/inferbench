@@ -1,0 +1,5 @@
+,memory_mb,min_agreement_with_fp32,deepset test,jailbreak test
+PyTorch CPU,1421.6561,1.0,0.9091,0.9749
+PyTorch GPU (MPS),604.8973,1.0,0.9091,0.9749
+ONNX fp32,1707.1145,1.0,0.9091,0.9749
+ONNX int8,1368.8504,0.9741,0.8991,0.9712
